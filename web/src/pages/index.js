@@ -21,18 +21,18 @@ const highlights = [
   //    '/Cursos',
   //},
 
-  //{
-  //  icon: '🧭',
+  {
+    icon: '🧭',
 
-  //  title:
-  //    'Documentación',
+    title:
+     'Documentación',
 
-  //  text:
-  //    'Guías organizadas para consultar procesos, conceptos y soluciones de soporte.',
+    text:
+      'Guías organizadas para consultar procesos, conceptos y soluciones de soporte.',
 
-  //  url:
-  //    '/docs/documentacion/isvleo/pruebasleo',
-  //},
+    url:
+     '/docs/documentacion/isvleo/pruebasleo',
+  },
 
   //{
   //  icon: '🛠️',
