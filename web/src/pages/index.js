@@ -94,7 +94,7 @@ export default function Home() {
   return (
 
     <Layout
-      title="Inicio"
+      title="prueba"
       description="Biblioteca de conocimiento y calculos de horas"
     >
 
